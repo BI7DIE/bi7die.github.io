@@ -1,7 +1,7 @@
 const CountdownTimer = (() => {
     const config = {
-        targetDate: "2026-6-7",
-        targetName: "高考",
+        targetDate: "2027-2-6",
+        targetName: "春节",
 
         units: {
             day: { text: "今日", unit: "小时" },
